@@ -61,6 +61,7 @@ hr {
     border-collapse: separate;
     border-spacing: 24px 0;
     table-layout: fixed;
+    margin: 0 auto;
 }
 
 .features td {
