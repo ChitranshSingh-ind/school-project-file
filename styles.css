@@ -1,0 +1,97 @@
+body {
+    font-family: 'Inter';
+    background-color: #f8f9fa;
+}
+
+#landing-img {
+    background-image: url('assets/creativity and innovation.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-collapse: collapse;
+    height: 200px;
+    width: 100%;
+}
+
+#landing-img td,
+th {
+    background: transparent;
+}
+
+h1 {
+    color: white;
+    font-size: x-large;
+}
+
+#landing-p {
+    font-size: small;
+    color: #464d53;
+}
+
+.common {
+    background-color: #004e81;
+    width: 100%;
+}
+
+.common td th {
+    color: white;
+}
+
+.emoji {
+    text-align: center;
+}
+
+h2 {
+    color: #004e81;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+hr {
+    background-color: #54af3a;
+    height: 3px;
+    width: 25%;
+
+}
+
+.features {
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: separate;
+    border-spacing: 24px 0;
+    table-layout: fixed;
+}
+
+.features td {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    padding: 36px 24px;
+    text-align: center;
+    vertical-align: top;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.features td:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.features td h3 {
+    color: #0b4a6f;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    line-height: 1.3;
+}
+.features td p{
+    color: #6c757d;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+img{
+    height: 50px;
+}
